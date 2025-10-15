@@ -1,0 +1,32 @@
+:root {
+}
+
+.background {
+    background-color: rgb(99, 170, 105);
+}
+
+.message {
+    background-color: rgb(255, 255, 255);
+    background-image: none;
+    -unity-slice-scale: 1px;
+    -unity-slice-left: 1;
+    -unity-slice-top: 1;
+    -unity-slice-right: 1;
+    -unity-slice-bottom: 1;
+    -unity-slice-type: sliced;
+    background-position-x: center 0;
+    background-size: 100% 100%;
+    -unity-background-scale-mode: scale-to-fit;
+    border-top-width: 0;
+    border-top-right-radius: 25px;
+    border-right-width: 10px;
+    border-bottom-width: 0;
+    border-left-width: 10px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    border-bottom-left-radius: 25px;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}

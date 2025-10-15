@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Content/Ui/DialogueWindow.uss?fileID=7433441132597879392&amp;guid=857b67fe73ab27d488268a11b5d2e259&amp;type=3#DialogueWindow" />
+    <ui:VisualElement name="Background" data-source-type="ToolkitTests.DialogueData, Assembly-CSharp" class="background" style="flex-grow: 1; flex-direction: column; align-content: flex-start; justify-content: flex-end; padding-top: 32px; padding-right: 32px; padding-bottom: 32px; padding-left: 32px;">
+        <ui:ListView item-template="project://database/Assets/Content/Ui/MessageTemplate.uxml?fileID=9197481963319205126&amp;guid=598519e9a6757564b98062c26e5c3454&amp;type=3#MessageTemplate" binding-source-selection-mode="AutoAssign" virtualization-method="DynamicHeight" name="MessagesList" allow-remove="true" show-border="false" selection-type="None" focusable="false" show-foldout-header="false" show-alternating-row-backgrounds="None" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; bottom: 0; left: auto; position: relative; right: 0; flex-direction: column; -unity-background-scale-mode: scale-to-fit; background-position-x: right 0; background-position-y: bottom 0;" />
+        <ui:VisualElement name="SendMessageBlock" style="flex-grow: 0; flex-shrink: 0; flex-direction: row; flex-wrap: nowrap; align-items: stretch; justify-content: space-between;">
+            <ui:TextField placeholder-text="Write messag..." auto-correction="true" multiline="true" style="flex-shrink: 1; flex-grow: 1; padding-right: 32px;">
+                <Bindings>
+                    <ui:DataBinding property="value" data-source-path="SendingMessage" binding-mode="TwoWay" />
+                </Bindings>
+            </ui:TextField>
+            <ui:Button text="Send" double-click-selects-word="false" triple-click-selects-line="false" name="SendButton" style="align-items: auto; width: 400px; background-color: rgb(255, 255, 255);" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
